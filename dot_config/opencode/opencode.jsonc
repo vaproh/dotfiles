@@ -1,19 +1,10 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "plugins": [
-    "@tarquinen/opencode-dcp@3.2.0",
+    "@cortexkit/opencode-magic-context@0.49.130",
     "@dietrichgebert/ponytail@5.3.3",
     "opencode-skills-collection@4.1.41",
     "@maestria/opencode@0.16.0",
-    {
-      "package": "@knikolov/opencode-plugin-simple-memory@2.0.0",
-      "options": {
-        "autoLoad": true,
-        "autoSave": true,
-        "contextLimit": 3,
-        "contextMaxChars": 800,
-      },
-    },
   ],
   "update": "disable",
   "watcher": {
@@ -27,7 +18,7 @@
     ],
   },
   "compaction": {
-    "buffer": 20000,
+    "auto": false,
   },
   "tool_output": {
     "max_lines": 1000,
@@ -122,6 +113,15 @@
         "environment": {
           "FIRECRAWL_API_KEY": "{env:FIRECRAWL_API_KEY}"
         }
+      },
+      "rea": {
+        "type": "local",
+        "command": [
+          "/usr/bin/node",
+          "/home/vaproh/.npm/_npx/af752b90495482d7/node_modules/.bin/rea",
+          "mcp"
+        ],
+        "disabled": false
       },
       // "blender": {
       //   "type": "local",
