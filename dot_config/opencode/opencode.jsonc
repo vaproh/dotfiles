@@ -4,7 +4,6 @@
     "@cortexkit/opencode-magic-context@0.49.130",
     "@dietrichgebert/ponytail@5.3.3",
     "opencode-skills-collection@4.1.41",
-    "@maestria/opencode@0.16.0",
   ],
   "update": "disable",
   "watcher": {
